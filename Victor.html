@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+
+  <title>Victor Esquivel Profile</title>
+  <style>
+    
+* { box-sizing: border-box; }
+      html, body {margin: 0}
+    body {
+      font: 18px/1.6 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: black;
+      background-color: white;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .wrap{max-width:980px;
+      margin:0 auto;
+      padding:24px}
+
+    header{padding:28px 0 8px;
+      border-bottom:1px solid var(--line)}
+
+    h1{
+      margin:0 0 6px;
+      font-size:1.9rem;
+      letter-spacing:.2px}
+
+    .subtitle{margin:0;
+      color:var(--muted)}
+
+    nav{margin-top:14px;
+      display:flex;
+      gap:.5rem;
+      flex-wrap:wrap}
+
+    nav a{
+      text-decoration:none;color:var(--text);
+      border:1px solid var(--line);padding:.4rem .7rem;border-radius:10px
+    }
+
+   
+      
+    
+
+    main{display:grid;
+      gap:18px;
+      margin-top:18px}
+      
+    .panel{
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px 18px;
+    }
+    h2{margin:0 0 10px;
+      font-size:1.2rem;
+      color:#900d0d
+    
+    }
+
+    h3{margin:.2rem 0 .2rem;
+      font-size:1.05rem}
+    .muted{
+      color:var(--muted)}
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:.5rem}
+    .chip{border:1px solid var(--line);
+      padding:.25rem .55rem;
+      border-radius:999px;
+      font-size:.9rem}
+
+    ul{padding-left:18px;
+      margin:.4rem 0}
+
+    li{margin:.25rem 0}
+
+    
+    @media (min-width:860px){
+      main{grid-template-columns:2fr 1fr;align-items:start}
+      .span-2{grid-column:span 2}
+    }
+
+    
+    a.inline{color:var(--accent);
+      text-decoration:none;
+      border-bottom:1px dotted currentColor}
+    a.inline:hover{border-bottom-style:solid}
+
+    footer{
+      margin:26px 0 10px;
+      color:var(--muted);
+      text-align:center;
+      border-top:1px solid var(--line);
+      padding-top:12px;
+      font-size:.95rem;
+    }
+
+    .head{display:flex;gap:16px;align-items:center}
+
+    .head img{
+      width:96px;height:96px;border-radius:50%;object-fit:cover;
+      border:2px solid rgba(11, 125, 153, 0.15)
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="head">
+        <img src="images/Victor.jpeg" alt=" Victor Profile">
+          <h1>Victor Esquivel</h1>
+          <p class="subtitle">Student at NEIU • Information Technology &amp; Marketer • Chicago, IL</p>
+        </div>
+      </div>
+      <nav aria-label="Page sections">
+        <a href ="index.html">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#summary">Summary</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Left column -->
+<section id="about" class="panel span-2">
+      <h2>About Me</h2>
+      <p>Hi! I'm Victor Esquivel, a junior at Northeastern Illinois University studying Computer Science with a focus on Information Technology. I'm passionate about web development while learning mulitple programming languages, and I enjoy collaborating on coding projects and learning new technologies.</p>
+      <p>To Elaborate more, My outlook around CS is viable in terms of working with professors, tutoring, faculty, and touching base with Github. 
+      I am dedicated to building a strong foundation in both technical skills and teamwork, aiming to contribute effectively in any project I undertake.
+      <b>Moreover</b> , I am enthusiastic about exploring various new faces of technology, including machine learning and cybersecurity, as I progress in my academic and professional journey in IT.
+      </p>
+    </section>
+
+    <section id="summary" class="panel">
+      <h2>Professional Summary</h2>
+      <p>Ambitious student building a foundation in <em>clean, accessible HTML/CSS</em>, Java OOP, and basic MySQL. I enjoy turning ideas into simple, usable pages and applying structured problem-solving from class to real tasks. Known for reliability, clear communication, and steady progress.
+      Enabling more time management of myself by working and schooling at a balacing level for my pace. I merge into certain hobbie</p>
+    </section>
+     
+    <section id="highlights" class="panel">
+      <h2>Highlights</h2>
+      <ul>
+        <li>Created a multi-page personal website with internal CSS and responsive layout.</li>
+        <li>Completed hands-on labs in networking and security fundamentals (uCertify).</li>
+        <li>Experience planning and decorating events, managing budgets and timelines.</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML5 &amp; CSS</span>
+        <span class="chip">Prototyping</span>
+        <span class="chip">Compressing Files</span>
+        <span class="chip">Java Functionality</span>
+        <span class="chip">MySQL Database</span>
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Teamwork &amp; Communication</span>
+      </div>
+    </section>
+
+    <!-- Right column -->
+    <aside class="panel">
+      <h2>Quick Facts</h2>
+      <ul>
+        <li><strong>Strengths:</strong> Organization, persistence, creativity</li>
+        <li><strong>Interests:</strong> Web dev, cybersecurity, event design</li>
+        <li><strong>Learning:</strong> Flexbox, semantic HTML, SQL queries</li>
+      </ul>
+    </aside>
+
+    <section id="education" class="panel">
+      <h2>Education</h2>
+      <h3>Northeastern Illinois University</h3>
+      <h4>B.S Computer Science Program</h4>
+      <h4>GPA: 3.5</h4>
+      <p class="muted">Expected May 2026</p>
+      
+      <h2>Relevant Coursework Enrolled</h2>
+      <ul>
+        <li>Client-Side Web Development (HTML/CSS/JS)</li>
+        <li>Object-Oriented Programming in Java</li>
+        <li>Database Management (MySQL / phpMyAdmin)</li>
+        <li>Computer Security</li>
+        <li>Discrete Structures</li>
+      </ul>
+    </section>
+
+    <section id="experience" class="panel">
+      <h2>Experience</h2>
+      <h3><em>Event Marketer For Family business</em></h3>
+      <p class="muted">Chicago, IL • 2022–Present</p>
+      <ul>
+        <li>Design decor for quinceañeras, weddings, and birthdays; build balloon backdrops.</li>
+        <li>Coordinate logistics, manage budgets, and meet client timelines.</li>
+      </ul>
+
+      <h3>Amazon fresh worker</h3>
+      <p class="muted"><em>Since April 2025 - Current</em></p>
+      <ul>
+        <li>Ability to ensure customer orders online while checking in and out.</li>
+        <li>Maintain equipment checklists and simple documentation.</li>
+        <li>Collaborate with team members to meet daily operational goals.</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="panel span-2">
+      <h2>Computer Science Experiences</h2>
+      <ul>
+        <li><strong>Java OOP:</strong> Four-page site (Home, Hobbies, Education, Work) using internal, External and Inline files with semantic tags.</li>
+        <li><strong>SQL Practice:</strong> Built tables & relationships in phpMyAdmin; wrote SELECT/INSERT queries.</li>
+        <li><strong>Security Labs:</strong> Practiced firewall basics and account hardening with guided exercises.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p><a class="inline" href="mailto:vesquivel3@neiu.edu">NEIU Email</a></p>
+      <p><a class="inline" href="https://www.linkedin.com/in/victor-esquivel-b1233b2b4" target="_blank" rel="noopener">LinkedIn</a></p>
+      <p><a class= "inline" href= "https://github.com/Vesquivel13">Github</a></p>
+    </section>
+
+    <footer>© 2025 Victor Esquivel — Midterm Profile</footer>
+  </div>
+</body>
+</html>
